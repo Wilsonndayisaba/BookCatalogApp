@@ -1,0 +1,11 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "java",
+            "name": "Run Book Catalog App",
+            "request": "launch",
+            "mainClass": "BookCatalogApp",
+            "vmArgs": "--module-path \"C:/Users/HP/Downloads/javafx-sdk-27.0.1.1/lib\" --add-modules javafx.controls --enable-native-access=javafx.graphics"        }
+    ]
+}
